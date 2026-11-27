@@ -35,6 +35,7 @@ spec:
       securityContext:
         fsGroup: 995
         fsGroupChangePolicy: OnRootMismatch
+  hostUsers: false
   volumeClaimTemplates:
   - metadata:
       name: config
