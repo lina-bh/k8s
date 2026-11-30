@@ -7,7 +7,7 @@ spec:
   interval: 24h
   ref:
     branch: main
-    commit: 64e3e05d482140114c9ba0341a6fe9830c4c741d
+    commit: d1061354adcdb92e20bd93139aa74a5bb62ee4ff
   url: https://github.com/cloudnative-pg/artifacts.git
 ---
 apiVersion: kustomize.toolkit.fluxcd.io/v1
