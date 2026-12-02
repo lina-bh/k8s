@@ -6,7 +6,7 @@ metadata:
 spec:
   interval: 24h
   ref:
-    tag: v0.0.37
+    tag: v0.0.38
   url: https://github.com/rancher/local-path-provisioner.git
 ---
 apiVersion: helm.toolkit.fluxcd.io/v2
