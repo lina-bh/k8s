@@ -21,6 +21,6 @@ helm = "4.3.3"
 kustomize = "5.8.3"
 
 [tools.helm-diff]
-version = "3.15.15"
+version = "v3.15.16"
 depends = ["helm"]
 postinstall = "helm plugin install $MISE_TOOL_INSTALL_PATH/diff"
