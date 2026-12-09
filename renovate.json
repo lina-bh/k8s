@@ -38,13 +38,11 @@
       ],
       "matchPackageNames": [
         "ghcr.io/home-operations/sonarr",
-        "ghcr.io/home-operations/prowlarr",
         "registry.k8s.io/nfd/charts/node-feature-discovery",
         "ghcr.io/prometheus-community/charts/prometheus-operator-crds",
         "ghcr.io/recyclarr/recyclarr",
         "ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack",
         "ghcr.io/project-zot/helm-charts/zot",
-        "ghcr.io/home-operations/radarr",
         "ghcr.io/cloudnative-pg/charts/cloudnative-pg",
         "quay.io/cilium/charts/cilium"
       ],
@@ -60,7 +58,9 @@
       "matchPackageNames": [
         "ghcr.io/external-secrets/charts/external-secrets",
         "ghcr.io/autobrr/qui",
-        "ghcr.io/project-zot/helm-charts/zot"
+        "ghcr.io/project-zot/helm-charts/zot",
+        "ghcr.io/home-operations/prowlarr",
+        "ghcr.io/home-operations/radarr"
       ],
       "matchUpdateTypes": [
         "minor",
