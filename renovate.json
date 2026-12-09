@@ -130,7 +130,8 @@
     {
       "matchManagers": ["mise"],
       "matchDepNames": [
-        "npm:renovate"
+        "npm:renovate",
+        "node"
       ],
       "matchUpdateTypes": [
         "minor", "patch"
@@ -141,6 +142,12 @@
       "matchDatasources": ["docker"],
       "matchPackageNames": ["ghcr.io/project-zot/helm-charts/zot"],
       "changelogUrl": "https://github.com/project-zot/zot/releases"
+    },
+    {
+      "matchManagers": ["mise"],
+      "matchDepNames": ["helm", "helm-diff", "kubectl"],
+      "matchUpdateTypes": ["patch"],
+      "automerge": true
     }
   ],
   "prConcurrentLimit": 0,
