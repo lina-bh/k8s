@@ -59,7 +59,8 @@
       ],
       "matchPackageNames": [
         "ghcr.io/external-secrets/charts/external-secrets",
-        "ghcr.io/autobrr/qui"
+        "ghcr.io/autobrr/qui",
+        "ghcr.io/project-zot/helm-charts/zot"
       ],
       "matchUpdateTypes": [
         "minor",
