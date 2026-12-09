@@ -134,6 +134,11 @@
         "minor", "patch"
       ],
       "automerge": true
+    },
+    {
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/project-zot/helm-charts/zot"],
+      "changelogUrl": "https://github.com/project-zot/zot/releases"
     }
   ],
   "prConcurrentLimit": 0,
