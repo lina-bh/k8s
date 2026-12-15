@@ -1,0 +1,55 @@
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: recyclarr
+spec:
+  interval: 24h
+  layerSelector:
+    mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
+    operation: copy
+  ref:
+    tag: 9.1.0
+  url: oci://ghcr.io/recyclarr/charts/recyclarr
+---
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: recyclarr
+spec:
+  chartRef:
+    kind: OCIRepository
+    name: recyclarr
+  interval: 24h
+  install:
+    crds: CreateReplace
+  upgrade:
+    crds: CreateReplace
+  values:
+    configs:
+      existingConfigMap: recyclarr-config
+    controller:
+      kind: CronJob
+    cronJob:
+      schedule: 0 0 * * 1
+    persistence:
+      state:
+        enabled: false
+    extraVolumes:
+    - name: sarr-apikey
+      secret:
+        secretName: sarr-apikey
+        items:
+        - key: apikey
+          path: apikey
+    - name: rarr-apikey
+      secret:
+        secretName: rarr-apikey
+        items:
+        - key: RADARR__AUTH__APIKEY
+          path: apikey
+    extraVolumeMounts:
+    - name: sarr-apikey
+      mountPath: /run/secrets/sarr-apikey
+    - name: rarr-apikey
+      mountPath: /run/secrets/rarr-apikey

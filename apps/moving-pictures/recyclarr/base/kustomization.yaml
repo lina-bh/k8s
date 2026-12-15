@@ -1,8 +1,7 @@
 ---
 resources:
-- cronjob.yaml
-- netpol.yaml
-- pvc_state.yaml
+- hr.yaml
+# - netpol.yaml
 configMapGenerator:
 - name: recyclarr-config
   files:
