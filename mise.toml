@@ -13,7 +13,7 @@ kubectl = "1.37.4"
 flux2 = "2.10.2"
 kubeconform = "0.8.0"
 kube-linter = "0.8.3"
-just = "1.59.0"
+just = "1.60.0"
 "aqua:home-operations/flate" = "0.8.2"
 "npm:renovate" = { version = "45.47.4", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 node = "24.24.0"
