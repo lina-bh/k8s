@@ -28,7 +28,7 @@ spec:
         - configMapRef:
             name: gluetun-overrides
             optional: true
-        image: "ghcr.io/qdm12/gluetun:latest@sha256:2af8d09b46f8b60437b67312a8509ab74d6a1afd71a460c896c19dc03208882d"
+        image: "ghcr.io/qdm12/gluetun:latest@sha256:b404f9f1f56d4b53138615cba5b880434e4187f2cb4d1b64276a3e11b08fd12f"
         imagePullPolicy: IfNotPresent
         lifecycle:
           stopSignal: SIGKILL
