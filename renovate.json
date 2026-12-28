@@ -40,11 +40,12 @@
         "ghcr.io/home-operations/sonarr",
         "registry.k8s.io/nfd/charts/node-feature-discovery",
         "ghcr.io/prometheus-community/charts/prometheus-operator-crds",
-        "ghcr.io/recyclarr/recyclarr",
+        "ghcr.io/recyclarr/charts/recyclarr",
         "ghcr.io/victoriametrics/helm-charts/victoria-metrics-k8s-stack",
         "ghcr.io/project-zot/helm-charts/zot",
         "ghcr.io/cloudnative-pg/charts/cloudnative-pg",
-        "quay.io/cilium/charts/cilium"
+        "quay.io/cilium/charts/cilium",
+        "ghcr.io/home-operations/qbittorrent"
       ],
       "matchUpdateTypes": [
         "patch"
@@ -120,34 +121,57 @@
     },
     {
       "groupName": "flux",
-      "matchDepNames": ["fluxcd/flux2", "flux2"]
+      "matchDepNames": [
+        "fluxcd/flux2",
+        "flux2"
+      ]
     },
     {
-      "matchDepNames": ["fluxcd/flux2", "flux2"],
-      "matchUpdateTypes": ["patch"],
-      "automerge": true
+      "automerge": true,
+      "matchDepNames": [
+        "fluxcd/flux2",
+        "flux2"
+      ],
+      "matchUpdateTypes": [
+        "patch"
+      ]
     },
     {
-      "matchManagers": ["mise"],
+      "automerge": true,
       "matchDepNames": [
         "npm:renovate",
         "node"
       ],
-      "matchUpdateTypes": [
-        "minor", "patch"
+      "matchManagers": [
+        "mise"
       ],
-      "automerge": true
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ]
     },
     {
-      "matchDatasources": ["docker"],
-      "matchPackageNames": ["ghcr.io/project-zot/helm-charts/zot"],
-      "changelogUrl": "https://github.com/project-zot/zot/releases"
+      "changelogUrl": "https://github.com/project-zot/zot/releases",
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "ghcr.io/project-zot/helm-charts/zot"
+      ]
     },
     {
-      "matchManagers": ["mise"],
-      "matchDepNames": ["helm", "helm-diff", "kubectl"],
-      "matchUpdateTypes": ["patch"],
-      "automerge": true
+      "automerge": true,
+      "matchDepNames": [
+        "helm",
+        "helm-diff",
+        "kubectl"
+      ],
+      "matchManagers": [
+        "mise"
+      ],
+      "matchUpdateTypes": [
+        "patch"
+      ]
     }
   ],
   "prConcurrentLimit": 0,
